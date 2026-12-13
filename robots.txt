@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/connell-cleaning-services-peabody/sitemap.xml
+Sitemap: https://local-business-guides.github.io/connell-cleaning-services-peabody/news-sitemap.xml
